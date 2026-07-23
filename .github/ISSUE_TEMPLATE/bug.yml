@@ -24,7 +24,6 @@ body:
     id: version
     attributes:
       label: Version
-      placeholder: "0.1.0"
     validations:
       required: true
   - type: dropdown
@@ -38,4 +37,3 @@ body:
         - CSV-only
     validations:
       required: true
-

@@ -1,6 +1,6 @@
 PYTHON ?= python
 
-.PHONY: install lint format-check typecheck test build demo screenshot verify
+.PHONY: install lint format-check typecheck test build demo screenshot package release-check verify
 
 install:
 	$(PYTHON) -m pip install -e ".[dev]"
@@ -26,9 +26,11 @@ demo:
 screenshot:
 	$(PYTHON) scripts/capture_screenshot.py
 
+package:
+	$(PYTHON) scripts/package_release.py
+
+release-check:
+	$(PYTHON) scripts/release_check.py
+
 verify:
-	$(PYTHON) -m ruff check .
-	$(PYTHON) -m ruff format --check .
-	$(PYTHON) -m mypy src
-	$(PYTHON) -m pytest -q --cov=src --cov-report=term-missing --cov-fail-under=80
-	$(PYTHON) -m build
+	$(PYTHON) scripts/verify.py
