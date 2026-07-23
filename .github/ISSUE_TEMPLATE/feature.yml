@@ -1,0 +1,27 @@
+name: Feature request
+description: Propose an improvement that respects the passive-observation boundary.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: What concrete diagnostic or teaching problem should be solved?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe inputs, outputs, and privacy implications.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy boundary
+      options:
+        - label: This proposal does not require enumerating nearby devices or capturing traffic.
+          required: true
+

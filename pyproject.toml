@@ -1,0 +1,115 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wifi-weatherglass"
+version = "0.1.0"
+description = "Turn passive Wi-Fi connection metrics into transparent wireless weather reports."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [
+  { name = "KanadeK", email = "121669563+KanadeK@users.noreply.github.com" },
+]
+keywords = [
+  "wifi",
+  "network-monitoring",
+  "home-network",
+  "visualization",
+  "privacy",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Framework :: FastAPI",
+  "Framework :: Pydantic :: 2",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: System :: Networking :: Monitoring",
+]
+dependencies = [
+  "fastapi==0.139.2",
+  "plotly==6.9.0",
+  "psutil==7.2.2",
+  "pydantic==2.13.4",
+  "streamlit==1.60.0",
+  "uvicorn==0.51.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "build==1.5.0",
+  "httpx==0.28.1",
+  "mypy==2.3.0",
+  "pip-audit==2.10.1",
+  "pytest==9.1.1",
+  "pytest-cov==7.1.0",
+  "ruff==0.15.22",
+]
+
+[project.scripts]
+wifi-weatherglass = "wifi_weatherglass.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/KanadeK/wifi-weatherglass"
+Documentation = "https://github.com/KanadeK/wifi-weatherglass#readme"
+Issues = "https://github.com/KanadeK/wifi-weatherglass/issues"
+Source = "https://github.com/KanadeK/wifi-weatherglass"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+wifi_weatherglass = ["py.typed"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "SIM", "UP", "RUF"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["S101"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+pretty = true
+show_error_codes = true
+packages = ["wifi_weatherglass"]
+mypy_path = "src"
+
+[tool.pytest.ini_options]
+addopts = ["--strict-config", "--strict-markers"]
+testpaths = ["tests"]
+markers = [
+  "unit: fast domain-level tests",
+  "integration: adapter and service boundary tests",
+  "e2e: user-entry end-to-end tests",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["wifi_weatherglass"]
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true
+skip_covered = true
+exclude_also = [
+  "if TYPE_CHECKING:",
+  "if __name__ == .__main__.:",
+]
