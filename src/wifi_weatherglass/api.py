@@ -84,7 +84,7 @@ async def analyze_csv(
         try:
             if int(content_length) > CSVAdapter.MAX_BYTES:
                 raise HTTPException(
-                    status_code=status.HTTP_413_REQUEST_ENTITY_TOO_LARGE,
+                    status_code=status.HTTP_413_CONTENT_TOO_LARGE,
                     detail="CSV exceeds the 5 MiB size limit",
                 )
         except ValueError as error:
