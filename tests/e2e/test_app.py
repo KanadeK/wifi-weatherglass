@@ -41,6 +41,20 @@ def test_streamlit_requires_file_for_upload_workflow() -> None:
     assert "choose a CSV file" in app.error[0].value
 
 
+def test_streamlit_shareable_query_runs_requested_fixture() -> None:
+    app = AppTest.from_file(str(APP))
+    app.query_params["sample"] = "roaming"
+    app.query_params["period"] = "weekly"
+    app.query_params["autorun"] = "1"
+    app.run(timeout=30)
+
+    assert not app.exception
+    assert app.selectbox[0].value == "Roaming instability"
+    assert app.radio[0].value == "weekly"
+    assert any("Storm" in markdown.value for markdown in app.markdown)
+    assert ("Roaming events", "7") in [(metric.label, metric.value) for metric in app.metric]
+
+
 def test_mobile_sidebar_regression_uses_adaptive_state() -> None:
     source = APP.read_text(encoding="utf-8")
     styles = APP.with_name("assets").joinpath("styles.css").read_text(encoding="utf-8")

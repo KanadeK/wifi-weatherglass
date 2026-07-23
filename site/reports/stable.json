@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-01-20T12:00:00Z",
+  "period": "all",
+  "reports": [
+    {
+      "schema_version": "1.0",
+      "generated_at": "2026-01-20T12:00:00Z",
+      "period": "all",
+      "period_key": "all",
+      "network_id": "network-b8483a612a05",
+      "metrics": {
+        "sample_count": 12,
+        "started_at": "2026-01-15T08:00:00Z",
+        "ended_at": "2026-01-15T08:55:00Z",
+        "signal_mean_dbm": -50.17,
+        "signal_min_dbm": -52.0,
+        "signal_stddev_db": 0.9,
+        "signal_stability_score": 94.61,
+        "latency_mean_ms": 13.67,
+        "latency_p95_ms": 16.0,
+        "latency_jitter_ms": 1.91,
+        "packet_loss_pct": 0.0,
+        "channel_utilization_pct": 20.0,
+        "roaming_events": 0
+      },
+      "weather": {
+        "level": "clear",
+        "label": "Clear",
+        "score": 94.62,
+        "raw_components": {
+          "signal": 88.51,
+          "stability": 94.61,
+          "latency": 100.0,
+          "jitter": 100.0,
+          "packet_loss": 100.0,
+          "congestion": 80.0,
+          "roaming": 100.0
+        },
+        "weighted_components": {
+          "signal": 17.7,
+          "stability": 18.92,
+          "latency": 15.0,
+          "jitter": 15.0,
+          "packet_loss": 15.0,
+          "congestion": 8.0,
+          "roaming": 5.0
+        },
+        "rationale": [
+          "Weighted score 94.62/100 maps to clear.",
+          "Channel utilization contributed directly to the congestion component.",
+          "0 access-point transition(s) were detected between consecutive samples."
+        ]
+      },
+      "recommendations": [
+        "No urgent change is indicated; keep collecting samples to establish a baseline."
+      ],
+      "anomalies": [],
+      "samples": [
+        {
+          "timestamp": "2026-01-15T08:00:00Z",
+          "signal_dbm": -50.0,
+          "latency_ms": 12.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 18.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-15T08:05:00Z",
+          "signal_dbm": -51.0,
+          "latency_ms": 14.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 20.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-15T08:10:00Z",
+          "signal_dbm": -49.0,
+          "latency_ms": 13.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 19.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-15T08:15:00Z",
+          "signal_dbm": -50.0,
+          "latency_ms": 15.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 21.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-15T08:20:00Z",
+          "signal_dbm": -52.0,
+          "latency_ms": 13.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 20.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-15T08:25:00Z",
+          "signal_dbm": -50.0,
+          "latency_ms": 14.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 18.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-15T08:30:00Z",
+          "signal_dbm": -51.0,
+          "latency_ms": 16.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 22.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-15T08:35:00Z",
+          "signal_dbm": -49.0,
+          "latency_ms": 13.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 19.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-15T08:40:00Z",
+          "signal_dbm": -50.0,
+          "latency_ms": 14.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 21.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-15T08:45:00Z",
+          "signal_dbm": -51.0,
+          "latency_ms": 12.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 20.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-15T08:50:00Z",
+          "signal_dbm": -50.0,
+          "latency_ms": 15.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 23.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-15T08:55:00Z",
+          "signal_dbm": -49.0,
+          "latency_ms": 13.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 19.0,
+          "channel": 36,
+          "network_id": "network-b8483a612a05",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "python": "3.12.13",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "not reported",
+  "scenarios": {
+    "stable": {
+      "samples": 12,
+      "iterations": 500,
+      "median_ms": 0.325,
+      "p95_ms": 0.638
+    },
+    "congested": {
+      "samples": 12,
+      "iterations": 500,
+      "median_ms": 0.473,
+      "p95_ms": 0.918
+    },
+    "roaming": {
+      "samples": 12,
+      "iterations": 500,
+      "median_ms": 0.78,
+      "p95_ms": 1.499
+    }
+  }
+}

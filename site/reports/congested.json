@@ -1,0 +1,386 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-01-20T12:00:00Z",
+  "period": "all",
+  "reports": [
+    {
+      "schema_version": "1.0",
+      "generated_at": "2026-01-20T12:00:00Z",
+      "period": "all",
+      "period_key": "all",
+      "network_id": "network-c7eb1463d65f",
+      "metrics": {
+        "sample_count": 12,
+        "started_at": "2026-01-16T18:00:00Z",
+        "ended_at": "2026-01-16T18:55:00Z",
+        "signal_mean_dbm": -60.67,
+        "signal_min_dbm": -63.0,
+        "signal_stddev_db": 1.18,
+        "signal_stability_score": 92.93,
+        "latency_mean_ms": 69.58,
+        "latency_p95_ms": 95.0,
+        "latency_jitter_ms": 31.09,
+        "packet_loss_pct": 3.75,
+        "channel_utilization_pct": 87.58,
+        "roaming_events": 0
+      },
+      "weather": {
+        "level": "cloudy",
+        "label": "Cloudy",
+        "score": 52.48,
+        "raw_components": {
+          "signal": 65.18,
+          "stability": 92.93,
+          "latency": 44.28,
+          "jitter": 0.0,
+          "packet_loss": 53.12,
+          "congestion": 12.42,
+          "roaming": 100.0
+        },
+        "weighted_components": {
+          "signal": 13.04,
+          "stability": 18.59,
+          "latency": 6.64,
+          "jitter": 0.0,
+          "packet_loss": 7.97,
+          "congestion": 1.24,
+          "roaming": 5.0
+        },
+        "rationale": [
+          "Weighted score 52.48/100 maps to cloudy.",
+          "Channel utilization contributed directly to the congestion component.",
+          "0 access-point transition(s) were detected between consecutive samples."
+        ]
+      },
+      "recommendations": [
+        "Packet loss is elevated; inspect the access-point uplink and pause heavy transfers.",
+        "Latency or jitter is elevated; review queueing, QoS, and concurrent upload traffic.",
+        "Channel utilization is high; use the router's own channel survey before changing it."
+      ],
+      "anomalies": [
+        {
+          "timestamp": "2026-01-16T18:00:00Z",
+          "kind": "congestion",
+          "severity": "warning",
+          "observed": 82.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (82.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:05:00Z",
+          "kind": "congestion",
+          "severity": "warning",
+          "observed": 88.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (88.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:05:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 4.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (4.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:10:00Z",
+          "kind": "congestion",
+          "severity": "critical",
+          "observed": 91.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (91.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:10:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 3.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (3.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:15:00Z",
+          "kind": "congestion",
+          "severity": "warning",
+          "observed": 86.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (86.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:15:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 5.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (5.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:20:00Z",
+          "kind": "congestion",
+          "severity": "warning",
+          "observed": 84.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (84.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:20:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 4.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (4.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:25:00Z",
+          "kind": "congestion",
+          "severity": "warning",
+          "observed": 89.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (89.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:25:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 3.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (3.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:30:00Z",
+          "kind": "congestion",
+          "severity": "critical",
+          "observed": 93.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (93.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:30:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 6.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (6.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:35:00Z",
+          "kind": "congestion",
+          "severity": "warning",
+          "observed": 87.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (87.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:35:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 3.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (3.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:40:00Z",
+          "kind": "congestion",
+          "severity": "warning",
+          "observed": 90.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (90.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:40:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 4.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (4.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:45:00Z",
+          "kind": "congestion",
+          "severity": "warning",
+          "observed": 83.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (83.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:50:00Z",
+          "kind": "congestion",
+          "severity": "critical",
+          "observed": 92.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (92.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:50:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 5.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (5.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:55:00Z",
+          "kind": "congestion",
+          "severity": "warning",
+          "observed": 86.0,
+          "threshold": 75.0,
+          "message": "Channel utilization exceeded 75% (86.0%)."
+        },
+        {
+          "timestamp": "2026-01-16T18:55:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 4.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (4.0%)."
+        }
+      ],
+      "samples": [
+        {
+          "timestamp": "2026-01-16T18:00:00Z",
+          "signal_dbm": -59.0,
+          "latency_ms": 42.0,
+          "packet_loss_pct": 2.0,
+          "channel_utilization_pct": 82.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-16T18:05:00Z",
+          "signal_dbm": -61.0,
+          "latency_ms": 78.0,
+          "packet_loss_pct": 4.0,
+          "channel_utilization_pct": 88.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-16T18:10:00Z",
+          "signal_dbm": -60.0,
+          "latency_ms": 51.0,
+          "packet_loss_pct": 3.0,
+          "channel_utilization_pct": 91.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-16T18:15:00Z",
+          "signal_dbm": -62.0,
+          "latency_ms": 92.0,
+          "packet_loss_pct": 5.0,
+          "channel_utilization_pct": 86.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-16T18:20:00Z",
+          "signal_dbm": -60.0,
+          "latency_ms": 58.0,
+          "packet_loss_pct": 4.0,
+          "channel_utilization_pct": 84.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-16T18:25:00Z",
+          "signal_dbm": -61.0,
+          "latency_ms": 84.0,
+          "packet_loss_pct": 3.0,
+          "channel_utilization_pct": 89.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-16T18:30:00Z",
+          "signal_dbm": -63.0,
+          "latency_ms": 95.0,
+          "packet_loss_pct": 6.0,
+          "channel_utilization_pct": 93.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-16T18:35:00Z",
+          "signal_dbm": -60.0,
+          "latency_ms": 55.0,
+          "packet_loss_pct": 3.0,
+          "channel_utilization_pct": 87.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-16T18:40:00Z",
+          "signal_dbm": -61.0,
+          "latency_ms": 81.0,
+          "packet_loss_pct": 4.0,
+          "channel_utilization_pct": 90.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-16T18:45:00Z",
+          "signal_dbm": -59.0,
+          "latency_ms": 48.0,
+          "packet_loss_pct": 2.0,
+          "channel_utilization_pct": 83.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-16T18:50:00Z",
+          "signal_dbm": -62.0,
+          "latency_ms": 89.0,
+          "packet_loss_pct": 5.0,
+          "channel_utilization_pct": 92.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-16T18:55:00Z",
+          "signal_dbm": -60.0,
+          "latency_ms": 62.0,
+          "packet_loss_pct": 4.0,
+          "channel_utilization_pct": 86.0,
+          "channel": 6,
+          "network_id": "network-c7eb1463d65f",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        }
+      ]
+    }
+  ]
+}

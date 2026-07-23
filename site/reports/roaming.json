@@ -1,0 +1,420 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-01-20T12:00:00Z",
+  "period": "all",
+  "reports": [
+    {
+      "schema_version": "1.0",
+      "generated_at": "2026-01-20T12:00:00Z",
+      "period": "all",
+      "period_key": "all",
+      "network_id": "network-b7c496ef0563",
+      "metrics": {
+        "sample_count": 12,
+        "started_at": "2026-01-17T09:00:00Z",
+        "ended_at": "2026-01-17T09:55:00Z",
+        "signal_mean_dbm": -69.42,
+        "signal_min_dbm": -84.0,
+        "signal_stddev_db": 11.78,
+        "signal_stability_score": 0.0,
+        "latency_mean_ms": 108.75,
+        "latency_p95_ms": 220.0,
+        "latency_jitter_ms": 148.09,
+        "packet_loss_pct": 6.5,
+        "channel_utilization_pct": 53.67,
+        "roaming_events": 7
+      },
+      "weather": {
+        "level": "storm",
+        "label": "Storm",
+        "score": 16.59,
+        "raw_components": {
+          "signal": 45.73,
+          "stability": 0.0,
+          "latency": 0.0,
+          "jitter": 0.0,
+          "packet_loss": 18.75,
+          "congestion": 46.33,
+          "roaming": 0.0
+        },
+        "weighted_components": {
+          "signal": 9.15,
+          "stability": 0.0,
+          "latency": 0.0,
+          "jitter": 0.0,
+          "packet_loss": 2.81,
+          "congestion": 4.63,
+          "roaming": 0.0
+        },
+        "rationale": [
+          "Weighted score 16.59/100 maps to storm.",
+          "Channel utilization contributed directly to the congestion component.",
+          "7 access-point transition(s) were detected between consecutive samples."
+        ]
+      },
+      "recommendations": [
+        "Improve line of sight to the access point or move it away from dense obstacles.",
+        "Check for intermittent interference and compare the 2.4 GHz and 5/6 GHz bands.",
+        "Packet loss is elevated; inspect the access-point uplink and pause heavy transfers.",
+        "Latency or jitter is elevated; review queueing, QoS, and concurrent upload traffic.",
+        "Roaming occurred; align access-point security, channel width, and handoff settings."
+      ],
+      "anomalies": [
+        {
+          "timestamp": "2026-01-17T09:05:00Z",
+          "kind": "high_latency",
+          "severity": "warning",
+          "observed": 145.0,
+          "threshold": 100.0,
+          "message": "Latency exceeded 100 ms (145.0 ms)."
+        },
+        {
+          "timestamp": "2026-01-17T09:05:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 9.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (9.0%)."
+        },
+        {
+          "timestamp": "2026-01-17T09:05:00Z",
+          "kind": "roam",
+          "severity": "warning",
+          "observed": 1.0,
+          "threshold": 0.0,
+          "message": "The connected access point changed between samples."
+        },
+        {
+          "timestamp": "2026-01-17T09:05:00Z",
+          "kind": "weak_signal",
+          "severity": "warning",
+          "observed": -78.0,
+          "threshold": -75.0,
+          "message": "Signal fell below -75 dBm (-78.0 dBm)."
+        },
+        {
+          "timestamp": "2026-01-17T09:15:00Z",
+          "kind": "high_latency",
+          "severity": "warning",
+          "observed": 220.0,
+          "threshold": 100.0,
+          "message": "Latency exceeded 100 ms (220.0 ms)."
+        },
+        {
+          "timestamp": "2026-01-17T09:15:00Z",
+          "kind": "packet_loss",
+          "severity": "critical",
+          "observed": 14.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (14.0%)."
+        },
+        {
+          "timestamp": "2026-01-17T09:15:00Z",
+          "kind": "roam",
+          "severity": "warning",
+          "observed": 1.0,
+          "threshold": 0.0,
+          "message": "The connected access point changed between samples."
+        },
+        {
+          "timestamp": "2026-01-17T09:15:00Z",
+          "kind": "weak_signal",
+          "severity": "warning",
+          "observed": -84.0,
+          "threshold": -75.0,
+          "message": "Signal fell below -75 dBm (-84.0 dBm)."
+        },
+        {
+          "timestamp": "2026-01-17T09:20:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 3.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (3.0%)."
+        },
+        {
+          "timestamp": "2026-01-17T09:20:00Z",
+          "kind": "roam",
+          "severity": "warning",
+          "observed": 1.0,
+          "threshold": 0.0,
+          "message": "The connected access point changed between samples."
+        },
+        {
+          "timestamp": "2026-01-17T09:25:00Z",
+          "kind": "high_latency",
+          "severity": "warning",
+          "observed": 175.0,
+          "threshold": 100.0,
+          "message": "Latency exceeded 100 ms (175.0 ms)."
+        },
+        {
+          "timestamp": "2026-01-17T09:25:00Z",
+          "kind": "packet_loss",
+          "severity": "critical",
+          "observed": 11.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (11.0%)."
+        },
+        {
+          "timestamp": "2026-01-17T09:25:00Z",
+          "kind": "weak_signal",
+          "severity": "warning",
+          "observed": -80.0,
+          "threshold": -75.0,
+          "message": "Signal fell below -75 dBm (-80.0 dBm)."
+        },
+        {
+          "timestamp": "2026-01-17T09:30:00Z",
+          "kind": "roam",
+          "severity": "warning",
+          "observed": 1.0,
+          "threshold": 0.0,
+          "message": "The connected access point changed between samples."
+        },
+        {
+          "timestamp": "2026-01-17T09:35:00Z",
+          "kind": "high_latency",
+          "severity": "warning",
+          "observed": 198.0,
+          "threshold": 100.0,
+          "message": "Latency exceeded 100 ms (198.0 ms)."
+        },
+        {
+          "timestamp": "2026-01-17T09:35:00Z",
+          "kind": "packet_loss",
+          "severity": "critical",
+          "observed": 12.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (12.0%)."
+        },
+        {
+          "timestamp": "2026-01-17T09:35:00Z",
+          "kind": "roam",
+          "severity": "warning",
+          "observed": 1.0,
+          "threshold": 0.0,
+          "message": "The connected access point changed between samples."
+        },
+        {
+          "timestamp": "2026-01-17T09:35:00Z",
+          "kind": "weak_signal",
+          "severity": "warning",
+          "observed": -82.0,
+          "threshold": -75.0,
+          "message": "Signal fell below -75 dBm (-82.0 dBm)."
+        },
+        {
+          "timestamp": "2026-01-17T09:45:00Z",
+          "kind": "high_latency",
+          "severity": "warning",
+          "observed": 162.0,
+          "threshold": 100.0,
+          "message": "Latency exceeded 100 ms (162.0 ms)."
+        },
+        {
+          "timestamp": "2026-01-17T09:45:00Z",
+          "kind": "packet_loss",
+          "severity": "warning",
+          "observed": 10.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (10.0%)."
+        },
+        {
+          "timestamp": "2026-01-17T09:45:00Z",
+          "kind": "roam",
+          "severity": "warning",
+          "observed": 1.0,
+          "threshold": 0.0,
+          "message": "The connected access point changed between samples."
+        },
+        {
+          "timestamp": "2026-01-17T09:45:00Z",
+          "kind": "weak_signal",
+          "severity": "warning",
+          "observed": -79.0,
+          "threshold": -75.0,
+          "message": "Signal fell below -75 dBm (-79.0 dBm)."
+        },
+        {
+          "timestamp": "2026-01-17T09:55:00Z",
+          "kind": "high_latency",
+          "severity": "warning",
+          "observed": 205.0,
+          "threshold": 100.0,
+          "message": "Latency exceeded 100 ms (205.0 ms)."
+        },
+        {
+          "timestamp": "2026-01-17T09:55:00Z",
+          "kind": "packet_loss",
+          "severity": "critical",
+          "observed": 13.0,
+          "threshold": 2.0,
+          "message": "Packet loss exceeded 2% (13.0%)."
+        },
+        {
+          "timestamp": "2026-01-17T09:55:00Z",
+          "kind": "roam",
+          "severity": "warning",
+          "observed": 1.0,
+          "threshold": 0.0,
+          "message": "The connected access point changed between samples."
+        },
+        {
+          "timestamp": "2026-01-17T09:55:00Z",
+          "kind": "weak_signal",
+          "severity": "warning",
+          "observed": -83.0,
+          "threshold": -75.0,
+          "message": "Signal fell below -75 dBm (-83.0 dBm)."
+        }
+      ],
+      "samples": [
+        {
+          "timestamp": "2026-01-17T09:00:00Z",
+          "signal_dbm": -55.0,
+          "latency_ms": 24.0,
+          "packet_loss_pct": 0.0,
+          "channel_utilization_pct": 44.0,
+          "channel": 36,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-17T09:05:00Z",
+          "signal_dbm": -78.0,
+          "latency_ms": 145.0,
+          "packet_loss_pct": 9.0,
+          "channel_utilization_pct": 58.0,
+          "channel": 36,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-7e7206e84160",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-17T09:10:00Z",
+          "signal_dbm": -61.0,
+          "latency_ms": 38.0,
+          "packet_loss_pct": 2.0,
+          "channel_utilization_pct": 49.0,
+          "channel": 44,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-7e7206e84160",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-17T09:15:00Z",
+          "signal_dbm": -84.0,
+          "latency_ms": 220.0,
+          "packet_loss_pct": 14.0,
+          "channel_utilization_pct": 61.0,
+          "channel": 44,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-17T09:20:00Z",
+          "signal_dbm": -58.0,
+          "latency_ms": 42.0,
+          "packet_loss_pct": 3.0,
+          "channel_utilization_pct": 52.0,
+          "channel": 36,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-855d752dfadf",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-17T09:25:00Z",
+          "signal_dbm": -80.0,
+          "latency_ms": 175.0,
+          "packet_loss_pct": 11.0,
+          "channel_utilization_pct": 57.0,
+          "channel": 149,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-855d752dfadf",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-17T09:30:00Z",
+          "signal_dbm": -57.0,
+          "latency_ms": 31.0,
+          "packet_loss_pct": 1.0,
+          "channel_utilization_pct": 46.0,
+          "channel": 149,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-17T09:35:00Z",
+          "signal_dbm": -82.0,
+          "latency_ms": 198.0,
+          "packet_loss_pct": 12.0,
+          "channel_utilization_pct": 63.0,
+          "channel": 36,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-7e7206e84160",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-17T09:40:00Z",
+          "signal_dbm": -60.0,
+          "latency_ms": 36.0,
+          "packet_loss_pct": 2.0,
+          "channel_utilization_pct": 48.0,
+          "channel": 44,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-7e7206e84160",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-17T09:45:00Z",
+          "signal_dbm": -79.0,
+          "latency_ms": 162.0,
+          "packet_loss_pct": 10.0,
+          "channel_utilization_pct": 59.0,
+          "channel": 44,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-855d752dfadf",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-17T09:50:00Z",
+          "signal_dbm": -56.0,
+          "latency_ms": 29.0,
+          "packet_loss_pct": 1.0,
+          "channel_utilization_pct": 45.0,
+          "channel": 149,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-855d752dfadf",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        },
+        {
+          "timestamp": "2026-01-17T09:55:00Z",
+          "signal_dbm": -83.0,
+          "latency_ms": 205.0,
+          "packet_loss_pct": 13.0,
+          "channel_utilization_pct": 62.0,
+          "channel": 149,
+          "network_id": "network-b7c496ef0563",
+          "access_point_id": "ap-88eeabb15ea7",
+          "interface_name": "fixture0",
+          "source": "fixture"
+        }
+      ]
+    }
+  ]
+}

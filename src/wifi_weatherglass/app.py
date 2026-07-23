@@ -30,6 +30,27 @@ SOURCE_LABELS = {
 }
 
 
+def _query_value(name: str) -> str | None:
+    value = st.query_params.get(name)
+    return value if isinstance(value, str) else None
+
+
+def _default_source_label() -> str:
+    requested = _query_value("sample")
+    for label, value in SOURCE_LABELS.items():
+        if value == requested and value != "upload":
+            return label
+    return next(iter(SOURCE_LABELS))
+
+
+def _default_period() -> ReportPeriod:
+    requested = _query_value("period")
+    try:
+        return ReportPeriod(requested) if requested is not None else ReportPeriod.ALL
+    except ValueError:
+        return ReportPeriod.ALL
+
+
 def _stylesheet() -> str:
     return files("wifi_weatherglass").joinpath("assets/styles.css").read_text(encoding="utf-8")
 
@@ -183,6 +204,7 @@ def main() -> None:
     source_label = st.sidebar.selectbox(
         "Data source",
         list(SOURCE_LABELS),
+        index=list(SOURCE_LABELS).index(_default_source_label()),
         help="Packaged examples are synthetic and work without network access.",
     )
     source_name = SOURCE_LABELS[source_label]
@@ -193,10 +215,13 @@ def main() -> None:
             type=["csv"],
             help="Maximum 5 MiB. Network identifiers are masked in report output.",
         )
+    period_values = [candidate.value for candidate in ReportPeriod]
+    default_period = _default_period()
     period = ReportPeriod(
         st.sidebar.radio(
             "Report period",
-            [period.value for period in ReportPeriod],
+            period_values,
+            index=period_values.index(default_period.value),
             horizontal=False,
             format_func=lambda value: value.title(),
         )
@@ -214,7 +239,11 @@ def main() -> None:
         st.session_state.pop("wg_bundle", None)
         st.session_state["wg_identity"] = identity
 
-    if analyze_clicked:
+    autorun = _query_value("autorun") == "1" and source_name != "upload"
+    autorun_pending = autorun and st.session_state.get("wg_autorun_identity") != identity
+    if analyze_clicked or autorun_pending:
+        if autorun_pending:
+            st.session_state["wg_autorun_identity"] = identity
         try:
             if source_name == "upload":
                 if uploaded_bytes is None:
