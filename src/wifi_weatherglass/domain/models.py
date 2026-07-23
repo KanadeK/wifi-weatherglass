@@ -67,6 +67,7 @@ class ConnectionSample(DomainModel):
     latency_ms: float = Field(ge=0, le=60_000)
     packet_loss_pct: float = Field(ge=0, le=100)
     channel_utilization_pct: float | None = Field(default=None, ge=0, le=100)
+    channel: int | None = Field(default=None, ge=1, le=233)
     network_id: str = Field(min_length=1, max_length=128)
     access_point_id: str = Field(min_length=1, max_length=128)
     interface_name: str = Field(min_length=1, max_length=128)

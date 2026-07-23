@@ -1,0 +1,14 @@
+timestamp,signal_dbm,latency_ms,packet_loss_pct,channel_utilization_pct,channel,network_id,access_point_id,interface_name
+2026-01-16T18:00:00Z,-59,42,2,82,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+2026-01-16T18:05:00Z,-61,78,4,88,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+2026-01-16T18:10:00Z,-60,51,3,91,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+2026-01-16T18:15:00Z,-62,92,5,86,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+2026-01-16T18:20:00Z,-60,58,4,84,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+2026-01-16T18:25:00Z,-61,84,3,89,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+2026-01-16T18:30:00Z,-63,95,6,93,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+2026-01-16T18:35:00Z,-60,55,3,87,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+2026-01-16T18:40:00Z,-61,81,4,90,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+2026-01-16T18:45:00Z,-59,48,2,83,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+2026-01-16T18:50:00Z,-62,89,5,92,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+2026-01-16T18:55:00Z,-60,62,4,86,6,Synthetic Congested Lab,synthetic-ap-a,fixture0
+
