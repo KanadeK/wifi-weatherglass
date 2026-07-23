@@ -1,0 +1,14 @@
+timestamp,signal_dbm,latency_ms,packet_loss_pct,channel_utilization_pct,channel,network_id,access_point_id,interface_name
+2026-01-17T09:00:00Z,-55,24,0,44,36,Synthetic Roaming Lab,synthetic-ap-a,fixture0
+2026-01-17T09:05:00Z,-78,145,9,58,36,Synthetic Roaming Lab,synthetic-ap-b,fixture0
+2026-01-17T09:10:00Z,-61,38,2,49,44,Synthetic Roaming Lab,synthetic-ap-b,fixture0
+2026-01-17T09:15:00Z,-84,220,14,61,44,Synthetic Roaming Lab,synthetic-ap-a,fixture0
+2026-01-17T09:20:00Z,-58,42,3,52,36,Synthetic Roaming Lab,synthetic-ap-c,fixture0
+2026-01-17T09:25:00Z,-80,175,11,57,149,Synthetic Roaming Lab,synthetic-ap-c,fixture0
+2026-01-17T09:30:00Z,-57,31,1,46,149,Synthetic Roaming Lab,synthetic-ap-a,fixture0
+2026-01-17T09:35:00Z,-82,198,12,63,36,Synthetic Roaming Lab,synthetic-ap-b,fixture0
+2026-01-17T09:40:00Z,-60,36,2,48,44,Synthetic Roaming Lab,synthetic-ap-b,fixture0
+2026-01-17T09:45:00Z,-79,162,10,59,44,Synthetic Roaming Lab,synthetic-ap-c,fixture0
+2026-01-17T09:50:00Z,-56,29,1,45,149,Synthetic Roaming Lab,synthetic-ap-c,fixture0
+2026-01-17T09:55:00Z,-83,205,13,62,149,Synthetic Roaming Lab,synthetic-ap-a,fixture0
+

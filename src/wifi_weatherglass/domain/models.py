@@ -134,3 +134,12 @@ class AnalysisReport(DomainModel):
     recommendations: list[str]
     anomalies: list[AnomalyEvent]
     samples: list[ConnectionSample]
+
+
+class AnalysisBundle(DomainModel):
+    """One or more calendar reports produced from a single input."""
+
+    schema_version: str = "1.0"
+    generated_at: datetime
+    period: ReportPeriod
+    reports: list[AnalysisReport] = Field(min_length=1)

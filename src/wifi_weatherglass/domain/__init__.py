@@ -2,6 +2,7 @@
 
 from wifi_weatherglass.domain.metrics import calculate_metrics
 from wifi_weatherglass.domain.models import (
+    AnalysisBundle,
     AnalysisReport,
     AnomalyEvent,
     AnomalyKind,
@@ -15,6 +16,7 @@ from wifi_weatherglass.domain.models import (
 from wifi_weatherglass.domain.weather import assess_weather, make_recommendations
 
 __all__ = [
+    "AnalysisBundle",
     "AnalysisReport",
     "AnomalyEvent",
     "AnomalyKind",

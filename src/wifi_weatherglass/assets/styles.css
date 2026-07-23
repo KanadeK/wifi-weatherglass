@@ -1,0 +1,186 @@
+:root {
+  --wg-accent: #0f766e;
+  --wg-accent-strong: #115e59;
+  --wg-ink: #172033;
+  --wg-muted: #526174;
+  --wg-line: #d8e0e8;
+  --wg-surface: #f8fafc;
+  --wg-radius: 14px;
+}
+
+[data-testid="stAppViewContainer"] {
+  background:
+    radial-gradient(circle at 90% 0%, rgb(15 118 110 / 8%), transparent 28rem),
+    var(--wg-surface);
+}
+
+[data-testid="stHeader"] {
+  background: transparent;
+}
+
+.block-container {
+  max-width: 1240px;
+  padding-top: 2.25rem;
+  padding-bottom: 4rem;
+}
+
+.wg-masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(16rem, 0.75fr);
+  gap: 2rem;
+  align-items: end;
+  padding: 2rem;
+  border: 1px solid rgb(15 118 110 / 24%);
+  border-radius: var(--wg-radius);
+  background:
+    linear-gradient(135deg, rgb(15 23 42 / 98%), rgb(19 78 74 / 96%));
+  color: #f8fafc;
+  box-shadow: 0 20px 50px rgb(15 23 42 / 12%);
+}
+
+.wg-kicker {
+  margin: 0 0 0.7rem;
+  color: #99f6e4;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.wg-masthead h1 {
+  margin: 0;
+  max-width: 16ch;
+  color: #f8fafc;
+  font-size: clamp(2.2rem, 5vw, 4.6rem);
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+}
+
+.wg-masthead p:last-child {
+  margin: 0;
+  max-width: 34ch;
+  color: #d7e4e7;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.wg-weather {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  margin: 1.1rem 0 1.4rem;
+  padding: 1.2rem 1.35rem;
+  border: 1px solid var(--wg-line);
+  border-radius: var(--wg-radius);
+  background: rgb(255 255 255 / 88%);
+}
+
+.wg-weather-label {
+  margin: 0;
+  color: var(--wg-ink);
+  font-size: clamp(1.65rem, 3vw, 2.6rem);
+  font-weight: 750;
+  letter-spacing: -0.035em;
+}
+
+.wg-weather-meta {
+  margin: 0.25rem 0 0;
+  color: var(--wg-muted);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.78rem;
+}
+
+.wg-score {
+  color: var(--wg-accent-strong);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: clamp(1.8rem, 4vw, 3.2rem);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+}
+
+[data-testid="stMetric"] {
+  min-height: 7.3rem;
+  padding: 1rem 1.05rem;
+  border: 1px solid var(--wg-line);
+  border-radius: var(--wg-radius);
+  background: rgb(255 255 255 / 82%);
+}
+
+[data-testid="stMetricLabel"] {
+  color: var(--wg-muted);
+}
+
+[data-testid="stMetricValue"] {
+  color: var(--wg-ink);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.stButton > button,
+.stDownloadButton > button {
+  min-height: 2.75rem;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.stButton > button[kind="primary"] {
+  border-color: var(--wg-accent-strong);
+  background: var(--wg-accent-strong);
+  color: #f8fafc;
+}
+
+.stButton > button:focus-visible,
+.stDownloadButton > button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgb(13 148 136 / 42%) !important;
+  outline-offset: 2px;
+}
+
+[data-testid="stSidebar"] {
+  border-right: 1px solid var(--wg-line);
+}
+
+[data-testid="stSidebar"] h2 {
+  color: var(--wg-ink);
+  letter-spacing: -0.02em;
+}
+
+.wg-empty {
+  margin-top: 1rem;
+  padding: 1.4rem 1.5rem;
+  border: 1px dashed #94a3b8;
+  border-radius: var(--wg-radius);
+  color: var(--wg-muted);
+  background: rgb(255 255 255 / 64%);
+}
+
+@media (max-width: 767px) {
+  .block-container {
+    padding: 1rem;
+  }
+
+  .wg-masthead {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.35rem;
+  }
+
+  .wg-masthead h1 {
+    max-width: 12ch;
+  }
+
+  .wg-weather {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+

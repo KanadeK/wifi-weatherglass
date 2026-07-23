@@ -52,6 +52,7 @@ dev = [
 
 [project.scripts]
 wifi-weatherglass = "wifi_weatherglass.cli:main"
+wifi-weatherglass-api = "wifi_weatherglass.api:main"
 
 [project.urls]
 Homepage = "https://github.com/KanadeK/wifi-weatherglass"
@@ -67,7 +68,7 @@ include-package-data = true
 where = ["src"]
 
 [tool.setuptools.package-data]
-wifi_weatherglass = ["py.typed"]
+wifi_weatherglass = ["py.typed", "assets/*.css", "fixtures/*.csv"]
 
 [tool.ruff]
 target-version = "py312"
