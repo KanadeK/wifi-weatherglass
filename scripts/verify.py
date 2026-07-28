@@ -6,6 +6,7 @@ import argparse
 import os
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -38,19 +39,24 @@ def main() -> int:
     run("types", [python, "-m", "mypy", "src"])
     run("demo", [python, "scripts/generate_demo.py"])
     run("demo-drift", ["git", "diff", "--exit-code", "--", "site"])
-    run(
-        "tests",
-        [
-            python,
-            "-m",
-            "pytest",
-            "-q",
-            "--cov=src",
-            "--cov-report=term-missing",
-            "--cov-report=xml",
-            "--cov-fail-under=80",
-        ],
-    )
+    with tempfile.TemporaryDirectory(prefix="wifi-weatherglass-pytest-") as pytest_temp:
+        run(
+            "tests",
+            [
+                python,
+                "-m",
+                "pytest",
+                "-q",
+                "-p",
+                "no:cacheprovider",
+                "--basetemp",
+                pytest_temp,
+                "--cov=src",
+                "--cov-report=term-missing",
+                "--cov-report=xml",
+                "--cov-fail-under=80",
+            ],
+        )
     if not args.skip_build:
         run("build", [python, "-m", "build"])
     print("\nAll verification gates passed.", flush=True)

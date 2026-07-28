@@ -96,7 +96,7 @@ packages = ["wifi_weatherglass"]
 mypy_path = "src"
 
 [tool.pytest.ini_options]
-addopts = ["--strict-config", "--strict-markers", "--basetemp=.pytest-tmp"]
+addopts = ["--strict-config", "--strict-markers"]
 testpaths = ["tests"]
 markers = [
   "unit: fast domain-level tests",
