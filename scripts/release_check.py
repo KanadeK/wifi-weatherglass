@@ -60,7 +60,8 @@ def check_authors() -> None:
         ]
     )
     for record in records.split("\x1e"):
-        if not record.strip():
+        record = record.strip()
+        if not record:
             continue
         author_name, author_email, committer_name, committer_email, body = record.split(
             "\x00",
