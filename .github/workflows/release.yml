@@ -24,6 +24,12 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Configure canonical repository identity for release audit
+        shell: bash
+        run: |
+          git config --local user.name "KanadeK"
+          git config --local user.email "121669563+KanadeK@users.noreply.github.com"
+
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
