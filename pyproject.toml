@@ -30,7 +30,7 @@ classifiers = [
   "Topic :: System :: Networking :: Monitoring",
 ]
 dependencies = [
-  "fastapi==0.139.2",
+  "fastapi==0.140.13",
   "plotly==6.9.0",
   "psutil==7.2.2",
   "pydantic==2.13.4",
